@@ -21,3 +21,7 @@ None.
 ## Rules it follows
 It only shows information. It never equips, withdraws or moves items, and
 never clicks for you. It only looks at your own backpack and equipment.
+
+## Copyright
+
+© 2026 QuSpace Studios LLC. All rights reserved. See [LICENSE](LICENSE).
